@@ -171,6 +171,18 @@
     background:var(--surface-2); color:var(--muted); border:1px solid var(--line);
   }
   .badge.live{background:var(--accent-soft); color:var(--accent-text); border-color:color-mix(in srgb, var(--accent) 24%, transparent)}
+  .cat{
+    font-size:11.5px; font-weight:700; letter-spacing:.01em; padding:3px 10px;
+    border-radius:999px; border:1px solid transparent; white-space:nowrap;
+  }
+  .cat-career{color:#1c6b50; background:color-mix(in srgb, #1f8a63 13%, var(--surface)); border-color:color-mix(in srgb, #1f8a63 30%, transparent)}
+  .cat-own{color:#8a5417; background:color-mix(in srgb, #c47a1e 13%, var(--surface)); border-color:color-mix(in srgb, #c47a1e 30%, transparent)}
+  .cat-client{color:#2c4c9a; background:color-mix(in srgb, #2b4cd8 12%, var(--surface)); border-color:color-mix(in srgb, #2b4cd8 28%, transparent)}
+  @media (prefers-color-scheme: dark){
+    .cat-career{color:#84d9b4}
+    .cat-own{color:#f0c08a}
+    .cat-client{color:#b3c2ff}
+  }
   .meta{font-size:14px; color:var(--muted)}
   .proj ul{display:grid; gap:7px; margin:8px 0 4px}
   .proj li{position:relative; padding-left:17px; font-size:15.5px; color:var(--text)}
@@ -360,11 +372,12 @@
         <span class="sec-num">03</span>
         <h2>대표 프로젝트</h2>
       </div>
-      <p class="sec-lead">기획부터 배포, 운영 문서까지 맡은 순서대로 정리했습니다.</p>
+      <p class="sec-lead">기획부터 배포, 운영 문서까지 맡은 프로젝트입니다. 카드 앞 배지로 <b>재직 경력</b> · <b>자체 서비스</b> · <b>클라이언트 프로젝트</b>를 구분했습니다.</p>
 
       <div class="projects">
         <article class="proj">
           <div class="proj-top">
+            <span class="cat cat-client">클라이언트 프로젝트</span>
             <h3>비영리 재단 홈페이지 리뉴얼</h3>
             <span class="badge live">진행 중</span>
           </div>
@@ -381,10 +394,11 @@
 
         <article class="proj">
           <div class="proj-top">
-            <h3>호주 시드니 다지점 안경원 — 로스터 동기화 미들웨어</h3>
+            <span class="cat cat-career">재직 경력</span>
+            <h3>1001 Optometry — 로스터 동기화 미들웨어</h3>
             <span class="badge">운영 중</span>
           </div>
-          <p class="meta">2025.09 – 2026 상반기 · 소프트웨어 개발 인턴십 → 프로젝트 단위 협업</p>
+          <p class="meta">호주 시드니 다지점 안경원 · 2025.09 – 2026 상반기 · 소프트웨어 개발 인턴십 → 프로젝트 단위 협업</p>
           <ul>
             <li>인사 시스템과 예약 시스템 사이의 로스터 동기화 미들웨어를 <b>A to Z로 직접 개발</b> — 매장별 로스터 입력을 한 번의 동기화로 예약에 반영</li>
             <li>같은 시스템의 <b>운영 매뉴얼을 직접 작성</b>하고 여러 차례 개정 — 운영자가 그대로 따라 할 수 있는 로스터 운영 절차(PPT·문서), 신규 근무자(Locum) 등록 절차</li>
@@ -396,6 +410,7 @@
 
         <article class="proj">
           <div class="proj-top">
+            <span class="cat cat-own">자체 서비스</span>
             <h3>Dayvoro — 콘텐츠 사이트와 검색 데이터 파이프라인</h3>
             <span class="badge">운영 중</span>
           </div>
@@ -411,6 +426,7 @@
 
         <article class="proj">
           <div class="proj-top">
+            <span class="cat cat-own">자체 서비스</span>
             <h3>PTE TestMate — AI 음성 분석 백엔드</h3>
             <span class="badge">프로토타입</span>
           </div>
@@ -425,6 +441,7 @@
 
         <article class="proj">
           <div class="proj-top">
+            <span class="cat cat-career">재직 경력</span>
             <h3>Sizl-Soft — 스마트팩토리 MES</h3>
             <span class="badge">30여 개 공장</span>
           </div>
@@ -440,6 +457,7 @@
 
         <article class="proj">
           <div class="proj-top">
+            <span class="cat cat-career">재직 경력</span>
             <h3>Wizpace — 크립토 카피트레이딩 플랫폼</h3>
             <span class="badge">2022 – 2023</span>
           </div>
@@ -452,7 +470,7 @@
           <div class="tags"><span class="tag">프런트엔드 구조 설계</span><span class="tag">AWS</span><span class="tag">GitHub Actions</span></div>
         </article>
       </div>
-      <p class="note">* 고객사·기관명은 계약상 익명으로 표기했습니다. 상세 내용은 메일로 문의 주시면 편하게 공유드립니다.</p>
+      <p class="note">* 클라이언트 프로젝트(비영리 재단 홈페이지)는 계약상 익명으로 표기했습니다. 상세 내용은 메일로 문의 주시면 편하게 공유드립니다.</p>
     </div>
   </section>
 
@@ -546,7 +564,7 @@
           <tbody>
             <tr><td>2026.11 – 현재</td><td>프리랜서</td><td>비영리 재단 홈페이지 리뉴얼 (진행 중)</td></tr>
             <tr><td>2026.09 – 현재</td><td>프리랜서 (개인사업자)</td><td>Dayvoro 콘텐츠 사이트 구축·운영, 검색 데이터 파이프라인</td></tr>
-            <tr><td>2025.09 – 2026 상반기</td><td>호주 시드니 다지점 안경원 (리테일)</td><td>소프트웨어 개발 인턴십 → 로스터 동기화 미들웨어 개발·매뉴얼, VTO 검토·QA</td></tr>
+            <tr><td>2025.09 – 2026 상반기</td><td>1001 Optometry (시드니)</td><td>소프트웨어 개발 인턴십 → 로스터 동기화 미들웨어 개발·매뉴얼, VTO 검토·QA</td></tr>
             <tr><td>2022.02 – 2023.03</td><td>Wizpace (서울)</td><td>크립토 카피트레이딩 프런트엔드, 배포·테스트 자동화</td></tr>
             <tr><td>2020.07 – 2021.12</td><td>Sizl-Soft (인천)</td><td>스마트팩토리 MES 30여 개 공장 롤아웃, 태블릿 UI, 실시간 대시보드</td></tr>
             <tr><td>2020.03 – 2020.09</td><td>프리랜서</td><td>소상공인 웹사이트 퍼블리싱</td></tr>
