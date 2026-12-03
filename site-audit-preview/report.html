@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <title>Site Audit — 인쇄용 리포트</title>
-<link rel="stylesheet" href="app.css?v=12">
+<link rel="stylesheet" href="app.css?v=13">
 <link rel="stylesheet" href="print.css?v=11">
 <style>
   .canvas.report-canvas{width:1280px;height:800px;overflow:hidden}
-  .fan .page{width:640px;flex:none;transform-origin:top left;margin:0;padding:30px 30px 26px;box-shadow:0 12px 38px rgba(15,23,42,.24);border-radius:2px}
-  .fan .p1{transform:scale(.565) rotate(-1.4deg)}
-  .fan .p2{transform:scale(.565)}
-  .fan .p3{transform:scale(.565) rotate(1.4deg)}
-  .fan{display:flex;gap:22px;padding:36px 0 0 34px;align-items:flex-start}
+  .fan{display:flex;gap:20px;padding:26px 0 0 8px;align-items:flex-start}
+  .fan .slot{width:414px;height:548px;flex:none;position:relative}
+  .fan .page{position:absolute;top:0;left:0;width:640px;transform-origin:top left;margin:0;padding:30px 30px 26px;box-shadow:0 12px 38px rgba(15,23,42,.24);border-radius:2px}
+  .fan .p1{transform:scale(.645) rotate(-1.1deg)}
+  .fan .p2{transform:scale(.645)}
+  .fan .p3{transform:scale(.645) rotate(1.1deg)}
   .fan h1{font-size:26px}
   .fan .score-box .score{font-size:44px}
   .fan .cover-grid{grid-template-columns:150px 1fr;gap:18px;margin-top:20px}
@@ -29,7 +30,7 @@
   </div>
 
   <div class="fan">
-    <section class="page p1">
+    <div class="slot"><section class="page p1">
       <div class="report-head">
         <span class="report-logo-fallback">NORTHWIND STUDIO</span>
         <span class="report-date">2026. 12. 4.</span>
@@ -72,9 +73,9 @@
         </table>
       </div>
       <div class="footer-note">이 리포트는 Site Audit으로 생성되었습니다. · 요금: 월 $5 · 연 $39 · 평생 $49</div>
-    </section>
+    </section></div>
 
-    <section class="page p2">
+    <div class="slot"><section class="page p2">
       <h2>발견 사항 요약</h2>
       <table class="findings">
         <thead><tr><th>심각도</th><th>건수</th><th>영향 페이지</th></tr></thead>
@@ -113,9 +114,9 @@
         <div class="fix"><b>수정 방법:</b> 상품명 기반 alt를 템플릿으로 자동 생성하세요.</div>
       </div>
       <div class="footer-note">northwind-garden.com · 페이지 2</div>
-    </section>
+    </section></div>
 
-    <section class="page p3">
+    <div class="slot"><section class="page p3">
       <h2>전체 발견 사항</h2>
       <table class="findings">
         <thead><tr><th style="width:13%">심각도</th><th style="width:29%">항목</th><th style="width:11%">영향</th><th>수정 방법</th></tr></thead>
@@ -138,7 +139,7 @@
         </tbody>
       </table>
       <div class="footer-note">northwind-garden.com · 페이지 3 · 점검은 브라우저 안에서만 실행되었으며 페이지 내용은 외부로 전송되지 않았습니다.</div>
-    </section>
+    </section></div>
   </div>
 </div>
 </body>
