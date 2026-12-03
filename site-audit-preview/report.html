@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <title>Site Audit — 인쇄용 리포트</title>
-<link rel="stylesheet" href="app.css?v=13">
+<link rel="stylesheet" href="app.css?v=14">
 <link rel="stylesheet" href="print.css?v=11">
 <style>
   .canvas.report-canvas{width:1280px;height:800px;overflow:hidden}
-  .fan{display:flex;gap:20px;padding:26px 0 0 8px;align-items:flex-start}
-  .fan .slot{width:414px;height:548px;flex:none;position:relative}
+  .canvas.report-canvas{display:flex;flex-direction:column}
+  .fan{flex:1;display:flex;gap:20px;padding:0 0 0 8px;align-items:center}
+  .fan .slot{width:406px;height:560px;flex:none;position:relative}
+  .reportfoot{height:46px;flex:none;display:flex;align-items:center;justify-content:center;gap:10px;font-size:12.5px;color:#64748b;border-top:1px solid #dbe3ec;background:#eef2f7}
   .fan .page{position:absolute;top:0;left:0;width:640px;transform-origin:top left;margin:0;padding:30px 30px 26px;box-shadow:0 12px 38px rgba(15,23,42,.24);border-radius:2px}
-  .fan .p1{transform:scale(.645) rotate(-1.1deg)}
-  .fan .p2{transform:scale(.645)}
-  .fan .p3{transform:scale(.645) rotate(1.1deg)}
+  .fan .p1{transform:scale(.635) rotate(-1.1deg)}
+  .fan .p2{transform:scale(.635)}
+  .fan .p3{transform:scale(.635) rotate(1.1deg)}
   .fan h1{font-size:26px}
   .fan .score-box .score{font-size:44px}
   .fan .cover-grid{grid-template-columns:150px 1fr;gap:18px;margin-top:20px}
@@ -141,6 +143,7 @@
       <div class="footer-note">northwind-garden.com · 페이지 3 · 점검은 브라우저 안에서만 실행되었으며 페이지 내용은 외부로 전송되지 않았습니다.</div>
     </section></div>
   </div>
+  <div class="reportfoot">로고·연락처를 넣은 A4 리포트 · 브라우저에서 인쇄하거나 PDF로 저장 · 페이지 내용은 외부로 전송되지 않습니다</div>
 </div>
 </body>
 </html>
