@@ -221,7 +221,7 @@ html,body{background:#0b1220}
 }
 .copy{padding:0 56px 96px 72px;color:#e2e8f0;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .copy .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#93c5fd;background:rgba(59,130,246,.14);border:1px solid rgba(147,197,253,.28);border-radius:999px;padding:6px 14px}
-'.copy h1{font-size:50px;line-height:1.18;letter-spacing:-.025em;margin:24px 0 16px;color:#fff;font-weight:800}
+. copy h1{font-size:50px;line-height:1.18;letter-spacing:-.025em;margin:24px 0 16px;color:#fff;font-weight:800}
 .copy p.lead{font-size:18px;line-height:1.62;color:#c7d2e0;margin:0;max-width:600px}
 .copy ul{margin:34px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;max-width:560px}
 .copy ul li{display:flex;gap:10px;font-size:15.5px;color:#dbe4ef}
